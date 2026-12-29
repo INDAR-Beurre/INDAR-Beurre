@@ -1,4 +1,4 @@
-# Alexandre Gake
+# Alexandre Galke
 
 I build small, fast apps for Linux and Android, mostly in **Rust**, **Kotlin** and **TypeScript**. I like software that starts quickly, stays light and keeps out of the way.
 
