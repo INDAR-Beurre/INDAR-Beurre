@@ -2,7 +2,7 @@
 
 I build small, fast apps for Linux and Android, mostly in **Rust**, **Kotlin** and **TypeScript**. I like software that starts quickly, stays light and keeps out of the way.
 
-[Portfolio](https://alexandre-portfolio-951.netlify.app) · [All repositories](https://github.com/INDAR-Beurre?tab=repositories)
+[My website](https://indar-beurre.github.io/) · [All repositories](https://github.com/INDAR-Beurre?tab=repositories)
 
 ## Featured work
 
