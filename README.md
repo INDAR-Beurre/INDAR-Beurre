@@ -1,140 +1,48 @@
-<div align="center">
-  <h1>⚡ Alexandre Gake</h1>
-  <p>
-    <strong>Systems &amp; AI Product Engineer</strong> · <em>Privacy-First Native Apps &amp; On-Device Intelligence</em>
-  </p>
-  <p>
-    <a href="https://alexandre-portfolio-951.netlify.app"><img src="https://img.shields.io/badge/🌐_Portfolio-alexandre--portfolio-0077B6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
-    <a href="https://github.com/INDAR-Beurre?tab=repositories"><img src="https://img.shields.io/badge/🐙_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repos"/></a>
-    <img src="https://img.shields.io/badge/🐧_OS-Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux"/>
-  </p>
-</div>
+# Alexandre Gake
 
----
+I build small, fast apps for Linux and Android, mostly in **Rust**, **Kotlin** and **TypeScript**. I like software that starts quickly, stays light and keeps out of the way.
 
-### 💡 Core Engineering Philosophy
+[Portfolio](https://alexandre-portfolio-951.netlify.app) · [All repositories](https://github.com/INDAR-Beurre?tab=repositories)
 
-> *"Software should run on the user's hardware, respect their attention, and never leak their data."*
-
-- 🔒 **Local-First & Zero-Trust**: Building tools where raw audio, private documents, and keystrokes never leave localhost.
-- 🦀 **Native Muscle**: Designing in **Rust + Tauri 2** for sub-millisecond responsiveness, low memory ceilings, and zero Electron bloat.
-- 🧠 **On-Device AI Workflows**: Integrating `whisper.cpp` speech engines, quantized local model pipelines, and clean OpenAI-compatible gateway services.
-- 🐧 **Linux-First Daily Driver**: Development anchored on Arch Linux (Wayland, CachyOS, KDE Plasma 6) with cross-compilation targeting macOS & Windows.
-
----
-
-### 🔭 What I'm Shipping Right Now
-
-```yaml
-active_initiatives:
-  - project: "VoxForge"
-    status: "Active Iteration"
-    focus: "Universal push-to-talk on-device Whisper transcription via whisper.cpp + Rust daemon"
-  - project: "ForgeRoom"
-    status: "v0.1.0 Released"
-    focus: "Desktop AI developer workspace built with Tauri 2, SvelteKit & agentic runtime"
-  - project: "qwen-bridge"
-    status: "Maintained"
-    focus: "Zero-scraping OpenAI-compatible bridge to official Qwen CLI & Alibaba Model Studio"
-  - research:
-    - "Streaming token dispatch via Server-Sent Events (SSE) on edge runtimes"
-    - "Low-latency system-level text injection across macOS Accessibility APIs & Wayland protocols"
-```
-
----
-
-### 🚀 Selected Projects
+## Featured work
 
 <table>
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Category</th>
-      <th>Key Highlights</th>
-      <th>Stack</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/INDAR-Beurre/voxforge"><strong>VoxForge</strong></a></td>
-      <td>🎙️ On-Device AI</td>
-      <td>Privacy-first macOS push-to-talk dictation. Instant on-device transcription with zero cloud roundtrips, floating overlay, and global text injection.</td>
-      <td><code>Rust</code> <code>Tauri 2</code> <code>whisper.cpp</code></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/INDAR-Beurre/ForgeRoom"><strong>ForgeRoom</strong></a></td>
-      <td>⚡ Developer Tooling</td>
-      <td>Modern desktop dev workspace built for agentic AI workflows, contextual codebase interaction, and multi-model pairing.</td>
-      <td><code>Tauri 2</code> <code>SvelteKit</code> <code>TypeScript</code></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/INDAR-Beurre/qwen-bridge"><strong>qwen-bridge</strong></a> <a href="https://qwen-bridge.netlify.app/"><em>[Live]</em></a></td>
-      <td>🌉 AI Infrastructure</td>
-      <td>Lightweight gateway exposing OpenAI-compliant endpoints for Qwen models via official CLI &amp; enterprise APIs. Strictly no brittle web scraping.</td>
-      <td><code>Node.js</code> <code>OpenAI API</code> <code>SSE</code></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/INDAR-Beurre/modelbench"><strong>ModelBench</strong></a></td>
-      <td>📊 Evaluation Hub</td>
-      <td>Automated AI benchmark engine. Generates full-stack web apps across models and executes live LLM judge scoring on public leaderboards.</td>
-      <td><code>TypeScript</code> <code>LLM Eval</code> <code>Vite</code></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/INDAR-Beurre/puter-ai-playground"><strong>Puter AI Playground</strong></a></td>
-      <td>🧪 AI Sandbox</td>
-      <td>Interactive multi-modal workbench featuring visual step-by-step reasoning streams, Qwen Image 2.0 generation, and an SSE completions backend.</td>
-      <td><code>JavaScript</code> <code>Puter.js</code> <code>SSE</code></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/INDAR-Beurre/Opal"><strong>Opal</strong></a></td>
-      <td>🎵 Native Audio</td>
-      <td>Sleek, fluid YouTube Music client crafted with Flutter and a liquid-glass UI paradigm.</td>
-      <td><code>Dart</code> <code>Flutter</code></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/INDAR-Beurre/portfolio"><strong>Portfolio</strong></a> <a href="https://alexandre-portfolio-951.netlify.app"><em>[Live]</em></a></td>
-      <td>🌐 Web Experience</td>
-      <td>Dark glassmorphic portfolio dynamically hydrating live repository metadata and stats via GitHub REST APIs.</td>
-      <td><code>Next.js 16</code> <code>Tailwind 4</code> <code>Framer Motion</code></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/INDAR-Beurre/Banana"><strong>Banana Lux</strong></a> <a href="https://banana-eight-phi.vercel.app"><em>[Live]</em></a></td>
-      <td>🛍️ E-Commerce</td>
-      <td>Ultra-premium high-polish storefront with physics micro-interactions and atomic design token architecture.</td>
-      <td><code>Next.js 15</code> <code>TypeScript</code> <code>Tailwind</code></td>
-    </tr>
-  </tbody>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/INDAR-Beurre/dynamite-island"><img src="assets/dynamite-island.jpg" alt="Dynamite Island's app launcher open over a Linux desktop"></a>
+<h3><a href="https://github.com/INDAR-Beurre/dynamite-island">Dynamite Island</a></h3>
+<p>A Dynamic Island for the mangoWM desktop: music, launcher, control centre, clipboard and more. Written in Rust, with no GTK or Qt in the island.</p>
+<p><code>Rust</code> <code>Wayland</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/INDAR-Beurre/Rill"><img src="assets/rill.jpg" alt="Rill's start page with tabs and pinned sites"></a>
+<h3><a href="https://github.com/INDAR-Beurre/Rill">Rill</a></h3>
+<p>A quiet native web browser for Linux. No bundled Chromium, no account, no telemetry. <a href="https://indar-beurre.github.io/Rill/">Website</a></p>
+<p><code>Rust</code> <code>GTK</code> <code>WebKitGTK</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/INDAR-Beurre/coloros17-gboard"><img src="assets/gboard.jpg" alt="Light and dark ColorOS 17 style Gboard keyboards"></a>
+<h3><a href="https://github.com/INDAR-Beurre/coloros17-gboard">ColorOS 17 for Gboard</a></h3>
+<p>An unofficial Morphe patch that gives Gboard a glass interface and offline voice typing in German, French and English.</p>
+<p><code>Java</code> <code>Android</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/INDAR-Beurre/hoerraum"><img src="assets/hoerraum.jpg" alt="Hörraum's home screen and player"></a>
+<h3><a href="https://github.com/INDAR-Beurre/hoerraum">Hörraum</a></h3>
+<p>A German-language podcast player for Android with your own feeds, offline playback and timed transcripts. <a href="https://indar-beurre.github.io/hoerraum/">Website</a></p>
+<p><code>Kotlin</code> <code>Android</code></p>
+</td>
+</tr>
 </table>
 
----
+## More projects
 
-### 🧰 Tech Arsenal
-
-<div align="center">
-
-| Domain | Technologies &amp; Frameworks |
-|:---|:---|
-| **Core Systems &amp; Languages** | ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
-| **Native &amp; Desktop UI** | ![Tauri 2](https://img.shields.io/badge/Tauri_2-24C8DB?style=flat-square&logo=tauri&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
-| **Frontend &amp; Full-Stack** | ![Next.js 16](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React 19](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black) ![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white) ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
-| **AI, Speech &amp; Backend** | ![whisper.cpp](https://img.shields.io/badge/whisper.cpp-black?style=flat-square&logo=openai&logoColor=white) ![Qwen](https://img.shields.io/badge/Qwen-624AFF?style=flat-square&logoColor=white) ![OpenAI Spec](https://img.shields.io/badge/OpenAI_API_Spec-412991?style=flat-square&logo=openai&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
-| **Cloud, Edge &amp; Storage** | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
-| **Operating Environments** | ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white) ![Wayland](https://img.shields.io/badge/Wayland-FFAA00?style=flat-square&logoColor=black) |
-
-</div>
-
----
-
-### 📊 GitHub Activity &amp; Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=INDAR-Beurre&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" height="165" />
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=INDAR-Beurre&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" height="165" />
-</div>
-
----
-
-<div align="center">
-  <sub>Designed &amp; maintained by <strong>Alexandre Gake</strong> · <em>Built for speed, privacy, and zero fluff.</em></sub>
-</div>
+| Project | What it does |
+|:--|:--|
+| [**Beurre**](https://github.com/INDAR-Beurre/beurre) | A coding agent for the terminal, built on Bun |
+| [**Prism**](https://github.com/INDAR-Beurre/Prism) | Ask ChatGPT, Claude and Gemini the same question on Android and compare the answers |
+| [**VoxForge**](https://github.com/INDAR-Beurre/voxforge) | Push-to-talk dictation for macOS and Windows that runs Whisper on your own machine |
+| [**ForgeRoom**](https://github.com/INDAR-Beurre/ForgeRoom) | A desktop workspace for AI-assisted development, built with Tauri 2 and SvelteKit |
+| [**qwen-bridge**](https://github.com/INDAR-Beurre/qwen-bridge) | An OpenAI-compatible API for Qwen models ([live](https://qwen-bridge.netlify.app/)) |
